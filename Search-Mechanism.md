@@ -1,5 +1,3 @@
-Search mechanism working 3 basic conditions
-
 ### 1. Classic Search
 You can search new or already installed packages
 
