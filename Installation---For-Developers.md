@@ -6,3 +6,6 @@
 and then
 
 `npm install`
+
+After finished the editing code, you can distrubuted as an exe file with following code
+`npm run dist`
