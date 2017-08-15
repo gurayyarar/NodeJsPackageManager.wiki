@@ -37,4 +37,5 @@ OR you can write all of
 
 ### 6. Clear Search Input/Box
 When you type something, the clear button display right side of the search box. You can clear all query with this button.
+
 ![NodeJs Package Manager - Search Inside Only Dependencies](https://github.com/gurayyarar/NodeJsPackageManager/blob/master/images/documentation/search-mechanism/search-clear.gif)
